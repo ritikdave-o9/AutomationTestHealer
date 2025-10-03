@@ -1,0 +1,5 @@
+pages\LoginPage.class
+tests\PositiveLoginTests.class
+tests\NegativeLoginTests.class
+utils\BaseTest.class
+utils\TestLogger.class

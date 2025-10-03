@@ -1,0 +1,552 @@
+2025-10-02 23:05:18.113 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:18.120 [main] INFO  utils.TestLogger - STARTING TEST: testSuccessfulLoginWithAdminCredentials
+2025-10-02 23:05:18.121 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:18.121 [main] INFO  utils.TestLogger - STEP 1: Setting up WebDriver
+2025-10-02 23:05:18.121 [main] INFO  utils.TestLogger - INFO: Initializing chrome driver
+2025-10-02 23:05:21.271 [main] INFO  utils.TestLogger - INFO: Configuring WebDriver timeouts and settings
+2025-10-02 23:05:21.298 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver configuration completed
+2025-10-02 23:05:21.299 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver setup completed successfully
+2025-10-02 23:05:21.304 [main] INFO  utils.TestLogger - STEP 2: Starting test: Successful login with admin credentials
+2025-10-02 23:05:21.306 [main] INFO  utils.TestLogger - STEP 3: Navigating to login page
+2025-10-02 23:05:21.306 [main] INFO  utils.TestLogger - NAVIGATION: Opening URL - file:///D:/AutomationTestHealer/AutomationTest/../Example/index.html
+2025-10-02 23:05:21.412 [main] INFO  utils.TestLogger - ? SUCCESS: Successfully navigated to login page
+2025-10-02 23:05:21.442 [main] INFO  utils.TestLogger - INFO: LoginPage object initialized
+2025-10-02 23:05:21.443 [main] INFO  utils.TestLogger - STEP 4: Verifying login page is loaded
+2025-10-02 23:05:21.443 [main] INFO  utils.TestLogger - STEP 5: Verifying if login page is loaded
+2025-10-02 23:05:21.538 [main] INFO  utils.TestLogger - ? SUCCESS: Login page is loaded successfully
+2025-10-02 23:05:21.542 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Login page is loaded
+2025-10-02 23:05:21.542 [main] INFO  utils.TestLogger - STEP 6: Verifying login page title
+2025-10-02 23:05:21.543 [main] INFO  utils.TestLogger - STEP 7: Getting login page title
+2025-10-02 23:05:21.601 [main] INFO  utils.TestLogger - INFO: Login title: Login
+2025-10-02 23:05:21.602 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Page title is correct: Login
+2025-10-02 23:05:21.602 [main] INFO  utils.TestLogger - STEP 8: Performing login with valid admin credentials
+2025-10-02 23:05:21.602 [main] INFO  utils.TestLogger - STEP 9: Performing login with username: admin
+2025-10-02 23:05:21.602 [main] INFO  utils.TestLogger - STEP 10: Entering username: admin
+2025-10-02 23:05:21.764 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'username field'
+2025-10-02 23:05:21.765 [main] INFO  utils.TestLogger - ? SUCCESS: Username entered successfully
+2025-10-02 23:05:21.765 [main] INFO  utils.TestLogger - STEP 11: Entering password
+2025-10-02 23:05:21.891 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'password field'
+2025-10-02 23:05:21.892 [main] INFO  utils.TestLogger - ? SUCCESS: Password entered successfully
+2025-10-02 23:05:21.892 [main] INFO  utils.TestLogger - STEP 12: Clicking login button
+2025-10-02 23:05:21.992 [main] INFO  utils.TestLogger - ACTION: Click on element 'login button'
+2025-10-02 23:05:21.992 [main] INFO  utils.TestLogger - ? SUCCESS: Login button clicked successfully
+2025-10-02 23:05:21.992 [main] INFO  utils.TestLogger - ? SUCCESS: Login action completed
+2025-10-02 23:05:21.993 [main] INFO  utils.TestLogger - STEP 13: Waiting for login process to complete
+2025-10-02 23:05:21.993 [main] INFO  utils.TestLogger - INFO: Waiting for 2 seconds
+2025-10-02 23:05:23.998 [main] INFO  utils.TestLogger - STEP 14: Verifying login success message
+2025-10-02 23:05:23.998 [main] INFO  utils.TestLogger - STEP 15: Waiting for message to appear
+2025-10-02 23:05:24.031 [main] INFO  utils.TestLogger - ? SUCCESS: Message appeared
+2025-10-02 23:05:24.032 [main] INFO  utils.TestLogger - STEP 16: Getting message from message div
+2025-10-02 23:05:24.093 [main] INFO  utils.TestLogger - INFO: Message: Login successful! Redirecting...
+2025-10-02 23:05:24.093 [main] INFO  utils.TestLogger - INFO: Actual message received: Login successful! Redirecting...
+2025-10-02 23:05:24.093 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Login success message is displayed
+2025-10-02 23:05:24.094 [main] INFO  utils.TestLogger - ? SUCCESS: Test completed successfully - Admin login working correctly
+2025-10-02 23:05:24.099 [main] INFO  utils.TestLogger - STEP 17: Closing WebDriver
+2025-10-02 23:05:24.326 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver closed successfully
+2025-10-02 23:05:24.326 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:24.326 [main] INFO  utils.TestLogger - TEST COMPLETED: testSuccessfulLoginWithAdminCredentials - STATUS: PASSED
+2025-10-02 23:05:24.327 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:24.329 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:24.329 [main] INFO  utils.TestLogger - STARTING TEST: testSuccessfulLoginWithUserCredentials
+2025-10-02 23:05:24.329 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:24.329 [main] INFO  utils.TestLogger - STEP 1: Setting up WebDriver
+2025-10-02 23:05:24.329 [main] INFO  utils.TestLogger - INFO: Initializing chrome driver
+2025-10-02 23:05:25.214 [main] INFO  utils.TestLogger - INFO: Configuring WebDriver timeouts and settings
+2025-10-02 23:05:25.227 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver configuration completed
+2025-10-02 23:05:25.227 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver setup completed successfully
+2025-10-02 23:05:25.228 [main] INFO  utils.TestLogger - STEP 2: Starting test: Successful login with user credentials
+2025-10-02 23:05:25.228 [main] INFO  utils.TestLogger - STEP 3: Navigating to login page
+2025-10-02 23:05:25.228 [main] INFO  utils.TestLogger - NAVIGATION: Opening URL - file:///D:/AutomationTestHealer/AutomationTest/../Example/index.html
+2025-10-02 23:05:25.289 [main] INFO  utils.TestLogger - ? SUCCESS: Successfully navigated to login page
+2025-10-02 23:05:25.292 [main] INFO  utils.TestLogger - INFO: LoginPage object initialized
+2025-10-02 23:05:25.292 [main] INFO  utils.TestLogger - STEP 4: Verifying login page is loaded
+2025-10-02 23:05:25.293 [main] INFO  utils.TestLogger - STEP 5: Verifying if login page is loaded
+2025-10-02 23:05:25.353 [main] INFO  utils.TestLogger - ? SUCCESS: Login page is loaded successfully
+2025-10-02 23:05:25.354 [main] INFO  utils.TestLogger - STEP 6: Performing login with valid user credentials
+2025-10-02 23:05:25.354 [main] INFO  utils.TestLogger - STEP 7: Performing login with username: user
+2025-10-02 23:05:25.354 [main] INFO  utils.TestLogger - STEP 8: Entering username: user
+2025-10-02 23:05:25.514 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'username field'
+2025-10-02 23:05:25.514 [main] INFO  utils.TestLogger - ? SUCCESS: Username entered successfully
+2025-10-02 23:05:25.514 [main] INFO  utils.TestLogger - STEP 9: Entering password
+2025-10-02 23:05:25.674 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'password field'
+2025-10-02 23:05:25.674 [main] INFO  utils.TestLogger - ? SUCCESS: Password entered successfully
+2025-10-02 23:05:25.674 [main] INFO  utils.TestLogger - STEP 10: Clicking login button
+2025-10-02 23:05:25.797 [main] INFO  utils.TestLogger - ACTION: Click on element 'login button'
+2025-10-02 23:05:25.797 [main] INFO  utils.TestLogger - ? SUCCESS: Login button clicked successfully
+2025-10-02 23:05:25.797 [main] INFO  utils.TestLogger - ? SUCCESS: Login action completed
+2025-10-02 23:05:25.797 [main] INFO  utils.TestLogger - STEP 11: Waiting for login process to complete
+2025-10-02 23:05:25.798 [main] INFO  utils.TestLogger - INFO: Waiting for 2 seconds
+2025-10-02 23:05:27.799 [main] INFO  utils.TestLogger - STEP 12: Verifying login success message
+2025-10-02 23:05:27.799 [main] INFO  utils.TestLogger - STEP 13: Waiting for message to appear
+2025-10-02 23:05:27.818 [main] INFO  utils.TestLogger - ? SUCCESS: Message appeared
+2025-10-02 23:05:27.818 [main] INFO  utils.TestLogger - STEP 14: Getting message from message div
+2025-10-02 23:05:27.848 [main] INFO  utils.TestLogger - INFO: Message: Login successful! Redirecting...
+2025-10-02 23:05:27.848 [main] INFO  utils.TestLogger - INFO: Actual message received: Login successful! Redirecting...
+2025-10-02 23:05:27.849 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Login success message is displayed
+2025-10-02 23:05:27.849 [main] INFO  utils.TestLogger - ? SUCCESS: Test completed successfully - User login working correctly
+2025-10-02 23:05:27.849 [main] INFO  utils.TestLogger - STEP 15: Closing WebDriver
+2025-10-02 23:05:28.017 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver closed successfully
+2025-10-02 23:05:28.017 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:28.017 [main] INFO  utils.TestLogger - TEST COMPLETED: testSuccessfulLoginWithUserCredentials - STATUS: PASSED
+2025-10-02 23:05:28.017 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:28.018 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:28.018 [main] INFO  utils.TestLogger - STARTING TEST: testSuccessfulLoginWithDemoCredentials
+2025-10-02 23:05:28.018 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:28.018 [main] INFO  utils.TestLogger - STEP 1: Setting up WebDriver
+2025-10-02 23:05:28.018 [main] INFO  utils.TestLogger - INFO: Initializing chrome driver
+2025-10-02 23:05:28.651 [main] INFO  utils.TestLogger - INFO: Configuring WebDriver timeouts and settings
+2025-10-02 23:05:28.662 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver configuration completed
+2025-10-02 23:05:28.663 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver setup completed successfully
+2025-10-02 23:05:28.663 [main] INFO  utils.TestLogger - STEP 2: Starting test: Successful login with demo credentials
+2025-10-02 23:05:28.663 [main] INFO  utils.TestLogger - STEP 3: Navigating to login page
+2025-10-02 23:05:28.663 [main] INFO  utils.TestLogger - NAVIGATION: Opening URL - file:///D:/AutomationTestHealer/AutomationTest/../Example/index.html
+2025-10-02 23:05:28.731 [main] INFO  utils.TestLogger - ? SUCCESS: Successfully navigated to login page
+2025-10-02 23:05:28.732 [main] INFO  utils.TestLogger - INFO: LoginPage object initialized
+2025-10-02 23:05:28.732 [main] INFO  utils.TestLogger - STEP 4: Verifying login page is loaded
+2025-10-02 23:05:28.732 [main] INFO  utils.TestLogger - STEP 5: Verifying if login page is loaded
+2025-10-02 23:05:28.784 [main] INFO  utils.TestLogger - ? SUCCESS: Login page is loaded successfully
+2025-10-02 23:05:28.784 [main] INFO  utils.TestLogger - STEP 6: Performing login with valid demo credentials
+2025-10-02 23:05:28.784 [main] INFO  utils.TestLogger - STEP 7: Performing login with username: demo
+2025-10-02 23:05:28.784 [main] INFO  utils.TestLogger - STEP 8: Entering username: demo
+2025-10-02 23:05:28.964 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'username field'
+2025-10-02 23:05:28.964 [main] INFO  utils.TestLogger - ? SUCCESS: Username entered successfully
+2025-10-02 23:05:28.966 [main] INFO  utils.TestLogger - STEP 9: Entering password
+2025-10-02 23:05:29.127 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'password field'
+2025-10-02 23:05:29.127 [main] INFO  utils.TestLogger - ? SUCCESS: Password entered successfully
+2025-10-02 23:05:29.127 [main] INFO  utils.TestLogger - STEP 10: Clicking login button
+2025-10-02 23:05:29.241 [main] INFO  utils.TestLogger - ACTION: Click on element 'login button'
+2025-10-02 23:05:29.241 [main] INFO  utils.TestLogger - ? SUCCESS: Login button clicked successfully
+2025-10-02 23:05:29.241 [main] INFO  utils.TestLogger - ? SUCCESS: Login action completed
+2025-10-02 23:05:29.241 [main] INFO  utils.TestLogger - STEP 11: Waiting for login process to complete
+2025-10-02 23:05:29.241 [main] INFO  utils.TestLogger - INFO: Waiting for 2 seconds
+2025-10-02 23:05:31.256 [main] INFO  utils.TestLogger - STEP 12: Verifying login success message
+2025-10-02 23:05:31.256 [main] INFO  utils.TestLogger - STEP 13: Waiting for message to appear
+2025-10-02 23:05:31.273 [main] INFO  utils.TestLogger - ? SUCCESS: Message appeared
+2025-10-02 23:05:31.274 [main] INFO  utils.TestLogger - STEP 14: Getting message from message div
+2025-10-02 23:05:31.303 [main] INFO  utils.TestLogger - INFO: Message: Login successful! Redirecting...
+2025-10-02 23:05:31.303 [main] INFO  utils.TestLogger - INFO: Actual message received: Login successful! Redirecting...
+2025-10-02 23:05:31.303 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Login success message is displayed
+2025-10-02 23:05:31.303 [main] INFO  utils.TestLogger - ? SUCCESS: Test completed successfully - Demo login working correctly
+2025-10-02 23:05:31.304 [main] INFO  utils.TestLogger - STEP 15: Closing WebDriver
+2025-10-02 23:05:31.472 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver closed successfully
+2025-10-02 23:05:31.472 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:31.472 [main] INFO  utils.TestLogger - TEST COMPLETED: testSuccessfulLoginWithDemoCredentials - STATUS: PASSED
+2025-10-02 23:05:31.472 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:31.473 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:31.474 [main] INFO  utils.TestLogger - STARTING TEST: testLoginButtonFunctionality
+2025-10-02 23:05:31.474 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:31.474 [main] INFO  utils.TestLogger - STEP 1: Setting up WebDriver
+2025-10-02 23:05:31.474 [main] INFO  utils.TestLogger - INFO: Initializing chrome driver
+2025-10-02 23:05:32.109 [main] INFO  utils.TestLogger - INFO: Configuring WebDriver timeouts and settings
+2025-10-02 23:05:32.122 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver configuration completed
+2025-10-02 23:05:32.123 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver setup completed successfully
+2025-10-02 23:05:32.124 [main] INFO  utils.TestLogger - STEP 2: Starting test: Login button functionality
+2025-10-02 23:05:32.124 [main] INFO  utils.TestLogger - STEP 3: Navigating to login page
+2025-10-02 23:05:32.124 [main] INFO  utils.TestLogger - NAVIGATION: Opening URL - file:///D:/AutomationTestHealer/AutomationTest/../Example/index.html
+2025-10-02 23:05:32.183 [main] INFO  utils.TestLogger - ? SUCCESS: Successfully navigated to login page
+2025-10-02 23:05:32.185 [main] INFO  utils.TestLogger - INFO: LoginPage object initialized
+2025-10-02 23:05:32.185 [main] INFO  utils.TestLogger - STEP 4: Verifying login page is loaded
+2025-10-02 23:05:32.185 [main] INFO  utils.TestLogger - STEP 5: Verifying if login page is loaded
+2025-10-02 23:05:32.237 [main] INFO  utils.TestLogger - ? SUCCESS: Login page is loaded successfully
+2025-10-02 23:05:32.238 [main] INFO  utils.TestLogger - STEP 6: Verifying initial login button state
+2025-10-02 23:05:32.238 [main] INFO  utils.TestLogger - STEP 7: Checking if login button is enabled
+2025-10-02 23:05:32.259 [main] INFO  utils.TestLogger - INFO: Login button enabled: true
+2025-10-02 23:05:32.259 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Login button is enabled
+2025-10-02 23:05:32.259 [main] INFO  utils.TestLogger - STEP 8: Getting login button text
+2025-10-02 23:05:32.280 [main] INFO  utils.TestLogger - INFO: Login button text: Login
+2025-10-02 23:05:32.281 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Initial button text is correct: Login
+2025-10-02 23:05:32.281 [main] INFO  utils.TestLogger - STEP 9: Entering credentials and verifying button state
+2025-10-02 23:05:32.281 [main] INFO  utils.TestLogger - STEP 10: Entering username: admin
+2025-10-02 23:05:32.417 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'username field'
+2025-10-02 23:05:32.417 [main] INFO  utils.TestLogger - ? SUCCESS: Username entered successfully
+2025-10-02 23:05:32.418 [main] INFO  utils.TestLogger - STEP 11: Entering password
+2025-10-02 23:05:32.546 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'password field'
+2025-10-02 23:05:32.547 [main] INFO  utils.TestLogger - ? SUCCESS: Password entered successfully
+2025-10-02 23:05:32.547 [main] INFO  utils.TestLogger - STEP 12: Checking if login button is enabled
+2025-10-02 23:05:32.559 [main] INFO  utils.TestLogger - INFO: Login button enabled: true
+2025-10-02 23:05:32.560 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Login button remains enabled after entering credentials
+2025-10-02 23:05:32.560 [main] INFO  utils.TestLogger - STEP 13: Clicking login button and verifying state change
+2025-10-02 23:05:32.560 [main] INFO  utils.TestLogger - STEP 14: Clicking login button
+2025-10-02 23:05:32.649 [main] INFO  utils.TestLogger - ACTION: Click on element 'login button'
+2025-10-02 23:05:32.651 [main] INFO  utils.TestLogger - ? SUCCESS: Login button clicked successfully
+2025-10-02 23:05:32.651 [main] INFO  utils.TestLogger - INFO: Waiting for 1 seconds
+2025-10-02 23:05:33.659 [main] INFO  utils.TestLogger - STEP 15: Getting login button text
+2025-10-02 23:05:33.674 [main] INFO  utils.TestLogger - INFO: Login button text: Login
+2025-10-02 23:05:33.674 [main] INFO  utils.TestLogger - INFO: Button text during login: Login
+2025-10-02 23:05:33.674 [main] INFO  utils.TestLogger - INFO: Waiting for 3 seconds
+2025-10-02 23:05:36.677 [main] INFO  utils.TestLogger - STEP 16: Getting login button text
+2025-10-02 23:05:36.689 [main] ERROR utils.TestLogger - ? ERROR: Failed to get login button text - Exception: unexpected alert open: {Alert text : Welcome! In a real application, you would be redirected to the dashboard.}
+  (Session info: chrome=140.0.7339.208): Welcome! In a real application, you would be redirected to the dashboard.
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.15'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [afcd1b7d8255c5ab8e5ec9471f799ab8, findElement {using=id, value=loginButton}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.208, chrome: {chromedriverVersion: 140.0.7339.207 (17230b545fd..., userDataDir: C:\Users\RITIKD~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59678}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59678/devtoo..., se:cdpVersion: 140.0.7339.208, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: afcd1b7d8255c5ab8e5ec9471f799ab8
+2025-10-02 23:05:36.690 [main] ERROR utils.TestLogger - Stack trace:
+org.openqa.selenium.UnhandledAlertException: unexpected alert open: {Alert text : Welcome! In a real application, you would be redirected to the dashboard.}
+  (Session info: chrome=140.0.7339.208): Welcome! In a real application, you would be redirected to the dashboard.
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.15'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [afcd1b7d8255c5ab8e5ec9471f799ab8, findElement {using=id, value=loginButton}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.208, chrome: {chromedriverVersion: 140.0.7339.207 (17230b545fd..., userDataDir: C:\Users\RITIKD~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59678}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59678/devtoo..., se:cdpVersion: 140.0.7339.208, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: afcd1b7d8255c5ab8e5ec9471f799ab8
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:131) ~[selenium-remote-driver-4.15.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52) ~[selenium-remote-driver-4.15.0.jar:?]
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191) ~[selenium-remote-driver-4.15.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200) ~[selenium-remote-driver-4.15.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175) ~[selenium-remote-driver-4.15.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:607) ~[selenium-remote-driver-4.15.0.jar:?]
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165) ~[selenium-remote-driver-4.15.0.jar:?]
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59) ~[selenium-remote-driver-4.15.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:364) ~[selenium-remote-driver-4.15.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:358) ~[selenium-remote-driver-4.15.0.jar:?]
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68) ~[selenium-support-4.15.0.jar:?]
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38) ~[selenium-support-4.15.0.jar:?]
+	at jdk.proxy2/jdk.proxy2.$Proxy25.getText(Unknown Source) ~[?:?]
+	at pages.LoginPage.getLoginButtonText(LoginPage.java:254) ~[test-classes/:?]
+	at tests.PositiveLoginTests.testLoginButtonFunctionality(PositiveLoginTests.java:184) ~[test-classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.8.0.jar:7.8.0]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:848) [testng-7.8.0.jar:7.8.0]
+	at org.testng.TestRunner.run(TestRunner.java:621) [testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443) [testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437) [testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397) [testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336) [testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.8.0.jar:7.8.0]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280) [testng-7.8.0.jar:7.8.0]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200) [testng-7.8.0.jar:7.8.0]
+	at org.testng.TestNG.runSuites(TestNG.java:1114) [testng-7.8.0.jar:7.8.0]
+	at org.testng.TestNG.run(TestNG.java:1082) [testng-7.8.0.jar:7.8.0]
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308) [surefire-testng-3.2.2.jar:3.2.2]
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71) [surefire-testng-3.2.2.jar:3.2.2]
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113) [surefire-testng-3.2.2.jar:3.2.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385) [surefire-booter-3.2.2.jar:3.2.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162) [surefire-booter-3.2.2.jar:3.2.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507) [surefire-booter-3.2.2.jar:3.2.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495) [surefire-booter-3.2.2.jar:3.2.2]
+2025-10-02 23:05:36.700 [main] INFO  utils.TestLogger - STEP 17: Test failed - capturing screenshot
+2025-10-02 23:05:36.987 [main] INFO  utils.TestLogger - SCREENSHOT: Captured and saved at D:\AutomationTestHealer\AutomationTest\screenshots\testLoginButtonFunctionality_2025-10-02_23-05-36.png
+2025-10-02 23:05:36.987 [main] ERROR utils.TestLogger - ========================================
+2025-10-02 23:05:36.987 [main] ERROR utils.TestLogger - TEST FAILED: testLoginButtonFunctionality
+2025-10-02 23:05:36.987 [main] ERROR utils.TestLogger - FAILURE REASON: Test execution failed
+2025-10-02 23:05:36.987 [main] ERROR utils.TestLogger - EXCEPTION: unexpected alert open: {Alert text : Welcome! In a real application, you would be redirected to the dashboard.}
+  (Session info: chrome=140.0.7339.208): Welcome! In a real application, you would be redirected to the dashboard.
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.15'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [afcd1b7d8255c5ab8e5ec9471f799ab8, findElement {using=id, value=loginButton}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.208, chrome: {chromedriverVersion: 140.0.7339.207 (17230b545fd..., userDataDir: C:\Users\RITIKD~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59678}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59678/devtoo..., se:cdpVersion: 140.0.7339.208, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: afcd1b7d8255c5ab8e5ec9471f799ab8
+2025-10-02 23:05:36.988 [main] ERROR utils.TestLogger - STACK TRACE:
+org.openqa.selenium.UnhandledAlertException: unexpected alert open: {Alert text : Welcome! In a real application, you would be redirected to the dashboard.}
+  (Session info: chrome=140.0.7339.208): Welcome! In a real application, you would be redirected to the dashboard.
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.15'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [afcd1b7d8255c5ab8e5ec9471f799ab8, findElement {using=id, value=loginButton}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.208, chrome: {chromedriverVersion: 140.0.7339.207 (17230b545fd..., userDataDir: C:\Users\RITIKD~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59678}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59678/devtoo..., se:cdpVersion: 140.0.7339.208, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: afcd1b7d8255c5ab8e5ec9471f799ab8
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:131) ~[selenium-remote-driver-4.15.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52) ~[selenium-remote-driver-4.15.0.jar:?]
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191) ~[selenium-remote-driver-4.15.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200) ~[selenium-remote-driver-4.15.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175) ~[selenium-remote-driver-4.15.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:607) ~[selenium-remote-driver-4.15.0.jar:?]
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165) ~[selenium-remote-driver-4.15.0.jar:?]
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59) ~[selenium-remote-driver-4.15.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:364) ~[selenium-remote-driver-4.15.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:358) ~[selenium-remote-driver-4.15.0.jar:?]
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68) ~[selenium-support-4.15.0.jar:?]
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38) ~[selenium-support-4.15.0.jar:?]
+	at jdk.proxy2/jdk.proxy2.$Proxy25.getText(Unknown Source) ~[?:?]
+	at pages.LoginPage.getLoginButtonText(LoginPage.java:254) ~[test-classes/:?]
+	at tests.PositiveLoginTests.testLoginButtonFunctionality(PositiveLoginTests.java:184) ~[test-classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.8.0.jar:7.8.0]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:848) [testng-7.8.0.jar:7.8.0]
+	at org.testng.TestRunner.run(TestRunner.java:621) [testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443) [testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437) [testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397) [testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336) [testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.8.0.jar:7.8.0]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.8.0.jar:7.8.0]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280) [testng-7.8.0.jar:7.8.0]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200) [testng-7.8.0.jar:7.8.0]
+	at org.testng.TestNG.runSuites(TestNG.java:1114) [testng-7.8.0.jar:7.8.0]
+	at org.testng.TestNG.run(TestNG.java:1082) [testng-7.8.0.jar:7.8.0]
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308) [surefire-testng-3.2.2.jar:3.2.2]
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71) [surefire-testng-3.2.2.jar:3.2.2]
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113) [surefire-testng-3.2.2.jar:3.2.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385) [surefire-booter-3.2.2.jar:3.2.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162) [surefire-booter-3.2.2.jar:3.2.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507) [surefire-booter-3.2.2.jar:3.2.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495) [surefire-booter-3.2.2.jar:3.2.2]
+2025-10-02 23:05:36.989 [main] ERROR utils.TestLogger - ========================================
+2025-10-02 23:05:36.989 [main] INFO  utils.TestLogger - STEP 18: Closing WebDriver
+2025-10-02 23:05:37.176 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver closed successfully
+2025-10-02 23:05:37.176 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:37.176 [main] INFO  utils.TestLogger - TEST COMPLETED: testLoginButtonFunctionality - STATUS: FAILED
+2025-10-02 23:05:37.176 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:37.178 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:37.179 [main] INFO  utils.TestLogger - STARTING TEST: testFormFieldInteractions
+2025-10-02 23:05:37.179 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:37.179 [main] INFO  utils.TestLogger - STEP 1: Setting up WebDriver
+2025-10-02 23:05:37.179 [main] INFO  utils.TestLogger - INFO: Initializing chrome driver
+2025-10-02 23:05:37.870 [main] INFO  utils.TestLogger - INFO: Configuring WebDriver timeouts and settings
+2025-10-02 23:05:37.882 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver configuration completed
+2025-10-02 23:05:37.883 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver setup completed successfully
+2025-10-02 23:05:37.884 [main] INFO  utils.TestLogger - STEP 2: Starting test: Form field interactions
+2025-10-02 23:05:37.884 [main] INFO  utils.TestLogger - STEP 3: Navigating to login page
+2025-10-02 23:05:37.884 [main] INFO  utils.TestLogger - NAVIGATION: Opening URL - file:///D:/AutomationTestHealer/AutomationTest/../Example/index.html
+2025-10-02 23:05:37.963 [main] INFO  utils.TestLogger - ? SUCCESS: Successfully navigated to login page
+2025-10-02 23:05:37.964 [main] INFO  utils.TestLogger - INFO: LoginPage object initialized
+2025-10-02 23:05:37.964 [main] INFO  utils.TestLogger - STEP 4: Verifying login page is loaded
+2025-10-02 23:05:37.964 [main] INFO  utils.TestLogger - STEP 5: Verifying if login page is loaded
+2025-10-02 23:05:38.020 [main] INFO  utils.TestLogger - ? SUCCESS: Login page is loaded successfully
+2025-10-02 23:05:38.020 [main] INFO  utils.TestLogger - STEP 6: Testing username field interactions
+2025-10-02 23:05:38.020 [main] INFO  utils.TestLogger - STEP 7: Entering username: testuser
+2025-10-02 23:05:38.189 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'username field'
+2025-10-02 23:05:38.190 [main] INFO  utils.TestLogger - ? SUCCESS: Username entered successfully
+2025-10-02 23:05:38.190 [main] INFO  utils.TestLogger - STEP 8: Getting username field value
+2025-10-02 23:05:38.218 [main] INFO  utils.TestLogger - INFO: Username field value: testuser
+2025-10-02 23:05:38.218 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Username field contains correct value: testuser
+2025-10-02 23:05:38.218 [main] INFO  utils.TestLogger - STEP 9: Testing password field interactions
+2025-10-02 23:05:38.218 [main] INFO  utils.TestLogger - STEP 10: Entering password
+2025-10-02 23:05:38.377 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'password field'
+2025-10-02 23:05:38.378 [main] INFO  utils.TestLogger - ? SUCCESS: Password entered successfully
+2025-10-02 23:05:38.378 [main] INFO  utils.TestLogger - STEP 11: Getting password field value
+2025-10-02 23:05:38.400 [main] INFO  utils.TestLogger - INFO: Password field has value: true
+2025-10-02 23:05:38.400 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Password field contains correct value
+2025-10-02 23:05:38.400 [main] INFO  utils.TestLogger - STEP 12: Testing field clearing functionality
+2025-10-02 23:05:38.401 [main] INFO  utils.TestLogger - STEP 13: Clearing all form fields
+2025-10-02 23:05:38.487 [main] INFO  utils.TestLogger - ? SUCCESS: All form fields cleared
+2025-10-02 23:05:38.487 [main] INFO  utils.TestLogger - STEP 14: Getting username field value
+2025-10-02 23:05:38.507 [main] INFO  utils.TestLogger - INFO: Username field value: 
+2025-10-02 23:05:38.507 [main] INFO  utils.TestLogger - STEP 15: Getting password field value
+2025-10-02 23:05:38.527 [main] INFO  utils.TestLogger - INFO: Password field has value: false
+2025-10-02 23:05:38.527 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Fields cleared successfully
+2025-10-02 23:05:38.527 [main] INFO  utils.TestLogger - ? SUCCESS: Test completed successfully - Form field interactions working correctly
+2025-10-02 23:05:38.528 [main] INFO  utils.TestLogger - STEP 16: Closing WebDriver
+2025-10-02 23:05:38.695 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver closed successfully
+2025-10-02 23:05:38.695 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:38.695 [main] INFO  utils.TestLogger - TEST COMPLETED: testFormFieldInteractions - STATUS: PASSED
+2025-10-02 23:05:38.696 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:38.696 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:38.696 [main] INFO  utils.TestLogger - STARTING TEST: testPageNavigationAndUrl
+2025-10-02 23:05:38.696 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:38.696 [main] INFO  utils.TestLogger - STEP 1: Setting up WebDriver
+2025-10-02 23:05:38.696 [main] INFO  utils.TestLogger - INFO: Initializing chrome driver
+2025-10-02 23:05:39.390 [main] INFO  utils.TestLogger - INFO: Configuring WebDriver timeouts and settings
+2025-10-02 23:05:39.404 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver configuration completed
+2025-10-02 23:05:39.404 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver setup completed successfully
+2025-10-02 23:05:39.404 [main] INFO  utils.TestLogger - STEP 2: Starting test: Page navigation and URL verification
+2025-10-02 23:05:39.404 [main] INFO  utils.TestLogger - STEP 3: Navigating to login page
+2025-10-02 23:05:39.404 [main] INFO  utils.TestLogger - NAVIGATION: Opening URL - file:///D:/AutomationTestHealer/AutomationTest/../Example/index.html
+2025-10-02 23:05:39.488 [main] INFO  utils.TestLogger - ? SUCCESS: Successfully navigated to login page
+2025-10-02 23:05:39.489 [main] INFO  utils.TestLogger - INFO: LoginPage object initialized
+2025-10-02 23:05:39.489 [main] INFO  utils.TestLogger - STEP 4: Verifying login page is loaded
+2025-10-02 23:05:39.489 [main] INFO  utils.TestLogger - STEP 5: Verifying if login page is loaded
+2025-10-02 23:05:39.541 [main] INFO  utils.TestLogger - ? SUCCESS: Login page is loaded successfully
+2025-10-02 23:05:39.541 [main] INFO  utils.TestLogger - STEP 6: Verifying browser page title
+2025-10-02 23:05:39.551 [main] INFO  utils.TestLogger - INFO: Current page title: Login Page
+2025-10-02 23:05:39.551 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Browser title is correct: Login Page
+2025-10-02 23:05:39.551 [main] INFO  utils.TestLogger - STEP 7: Verifying current URL
+2025-10-02 23:05:39.557 [main] INFO  utils.TestLogger - INFO: Current URL: file:///D:/AutomationTestHealer/Example/index.html
+2025-10-02 23:05:39.558 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: URL is correct
+2025-10-02 23:05:39.558 [main] INFO  utils.TestLogger - ? SUCCESS: Test completed successfully - Page navigation and URL verification working correctly
+2025-10-02 23:05:39.558 [main] INFO  utils.TestLogger - STEP 8: Closing WebDriver
+2025-10-02 23:05:39.719 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver closed successfully
+2025-10-02 23:05:39.719 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:39.719 [main] INFO  utils.TestLogger - TEST COMPLETED: testPageNavigationAndUrl - STATUS: PASSED
+2025-10-02 23:05:39.719 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:39.721 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:39.721 [main] INFO  utils.TestLogger - STARTING TEST: testLoginWithInvalidUsername
+2025-10-02 23:05:39.721 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:39.721 [main] INFO  utils.TestLogger - STEP 1: Setting up WebDriver
+2025-10-02 23:05:39.721 [main] INFO  utils.TestLogger - INFO: Initializing chrome driver
+2025-10-02 23:05:40.361 [main] INFO  utils.TestLogger - INFO: Configuring WebDriver timeouts and settings
+2025-10-02 23:05:40.372 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver configuration completed
+2025-10-02 23:05:40.372 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver setup completed successfully
+2025-10-02 23:05:40.372 [main] INFO  utils.TestLogger - STEP 2: Starting test: Login with invalid username
+2025-10-02 23:05:40.372 [main] INFO  utils.TestLogger - STEP 3: Navigating to login page
+2025-10-02 23:05:40.372 [main] INFO  utils.TestLogger - NAVIGATION: Opening URL - file:///D:/AutomationTestHealer/AutomationTest/../Example/index.html
+2025-10-02 23:05:40.465 [main] INFO  utils.TestLogger - ? SUCCESS: Successfully navigated to login page
+2025-10-02 23:05:40.466 [main] INFO  utils.TestLogger - INFO: LoginPage object initialized
+2025-10-02 23:05:40.466 [main] INFO  utils.TestLogger - STEP 4: Verifying login page is loaded
+2025-10-02 23:05:40.466 [main] INFO  utils.TestLogger - STEP 5: Verifying if login page is loaded
+2025-10-02 23:05:40.527 [main] INFO  utils.TestLogger - ? SUCCESS: Login page is loaded successfully
+2025-10-02 23:05:40.527 [main] INFO  utils.TestLogger - STEP 6: Attempting login with invalid username: invaliduser
+2025-10-02 23:05:40.528 [main] INFO  utils.TestLogger - STEP 7: Performing login with username: invaliduser
+2025-10-02 23:05:40.528 [main] INFO  utils.TestLogger - STEP 8: Entering username: invaliduser
+2025-10-02 23:05:40.708 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'username field'
+2025-10-02 23:05:40.708 [main] INFO  utils.TestLogger - ? SUCCESS: Username entered successfully
+2025-10-02 23:05:40.708 [main] INFO  utils.TestLogger - STEP 9: Entering password
+2025-10-02 23:05:40.861 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'password field'
+2025-10-02 23:05:40.861 [main] INFO  utils.TestLogger - ? SUCCESS: Password entered successfully
+2025-10-02 23:05:40.861 [main] INFO  utils.TestLogger - STEP 10: Clicking login button
+2025-10-02 23:05:40.960 [main] INFO  utils.TestLogger - ACTION: Click on element 'login button'
+2025-10-02 23:05:40.960 [main] INFO  utils.TestLogger - ? SUCCESS: Login button clicked successfully
+2025-10-02 23:05:40.960 [main] INFO  utils.TestLogger - ? SUCCESS: Login action completed
+2025-10-02 23:05:40.960 [main] INFO  utils.TestLogger - STEP 11: Waiting for error message
+2025-10-02 23:05:40.960 [main] INFO  utils.TestLogger - INFO: Waiting for 2 seconds
+2025-10-02 23:05:42.971 [main] INFO  utils.TestLogger - STEP 12: Verifying error message is displayed
+2025-10-02 23:05:42.971 [main] INFO  utils.TestLogger - STEP 13: Waiting for message to appear
+2025-10-02 23:05:42.988 [main] INFO  utils.TestLogger - ? SUCCESS: Message appeared
+2025-10-02 23:05:42.988 [main] INFO  utils.TestLogger - STEP 14: Getting message from message div
+2025-10-02 23:05:43.018 [main] INFO  utils.TestLogger - INFO: Message: Invalid username or password. Try: admin/password123
+2025-10-02 23:05:43.018 [main] INFO  utils.TestLogger - INFO: Actual error message: Invalid username or password. Try: admin/password123
+2025-10-02 23:05:43.018 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Appropriate error message displayed for invalid username
+2025-10-02 23:05:43.019 [main] INFO  utils.TestLogger - ? SUCCESS: Test completed successfully - Invalid username properly rejected
+2025-10-02 23:05:43.019 [main] INFO  utils.TestLogger - STEP 15: Closing WebDriver
+2025-10-02 23:05:43.171 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver closed successfully
+2025-10-02 23:05:43.171 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:43.171 [main] INFO  utils.TestLogger - TEST COMPLETED: testLoginWithInvalidUsername - STATUS: PASSED
+2025-10-02 23:05:43.173 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:43.173 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:43.173 [main] INFO  utils.TestLogger - STARTING TEST: testLoginWithInvalidPassword
+2025-10-02 23:05:43.174 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:43.174 [main] INFO  utils.TestLogger - STEP 1: Setting up WebDriver
+2025-10-02 23:05:43.174 [main] INFO  utils.TestLogger - INFO: Initializing chrome driver
+2025-10-02 23:05:43.851 [main] INFO  utils.TestLogger - INFO: Configuring WebDriver timeouts and settings
+2025-10-02 23:05:43.863 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver configuration completed
+2025-10-02 23:05:43.863 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver setup completed successfully
+2025-10-02 23:05:43.864 [main] INFO  utils.TestLogger - STEP 2: Starting test: Login with invalid password
+2025-10-02 23:05:43.864 [main] INFO  utils.TestLogger - STEP 3: Navigating to login page
+2025-10-02 23:05:43.864 [main] INFO  utils.TestLogger - NAVIGATION: Opening URL - file:///D:/AutomationTestHealer/AutomationTest/../Example/index.html
+2025-10-02 23:05:43.930 [main] INFO  utils.TestLogger - ? SUCCESS: Successfully navigated to login page
+2025-10-02 23:05:43.931 [main] INFO  utils.TestLogger - INFO: LoginPage object initialized
+2025-10-02 23:05:43.931 [main] INFO  utils.TestLogger - STEP 4: Verifying login page is loaded
+2025-10-02 23:05:43.931 [main] INFO  utils.TestLogger - STEP 5: Verifying if login page is loaded
+2025-10-02 23:05:43.988 [main] INFO  utils.TestLogger - ? SUCCESS: Login page is loaded successfully
+2025-10-02 23:05:43.989 [main] INFO  utils.TestLogger - STEP 6: Attempting login with invalid password
+2025-10-02 23:05:43.989 [main] INFO  utils.TestLogger - STEP 7: Performing login with username: admin
+2025-10-02 23:05:43.989 [main] INFO  utils.TestLogger - STEP 8: Entering username: admin
+2025-10-02 23:05:44.178 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'username field'
+2025-10-02 23:05:44.178 [main] INFO  utils.TestLogger - ? SUCCESS: Username entered successfully
+2025-10-02 23:05:44.178 [main] INFO  utils.TestLogger - STEP 9: Entering password
+2025-10-02 23:05:44.324 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'password field'
+2025-10-02 23:05:44.324 [main] INFO  utils.TestLogger - ? SUCCESS: Password entered successfully
+2025-10-02 23:05:44.324 [main] INFO  utils.TestLogger - STEP 10: Clicking login button
+2025-10-02 23:05:44.429 [main] INFO  utils.TestLogger - ACTION: Click on element 'login button'
+2025-10-02 23:05:44.429 [main] INFO  utils.TestLogger - ? SUCCESS: Login button clicked successfully
+2025-10-02 23:05:44.429 [main] INFO  utils.TestLogger - ? SUCCESS: Login action completed
+2025-10-02 23:05:44.429 [main] INFO  utils.TestLogger - STEP 11: Waiting for error message
+2025-10-02 23:05:44.429 [main] INFO  utils.TestLogger - INFO: Waiting for 2 seconds
+2025-10-02 23:05:46.437 [main] INFO  utils.TestLogger - STEP 12: Verifying error message is displayed
+2025-10-02 23:05:46.437 [main] INFO  utils.TestLogger - STEP 13: Waiting for message to appear
+2025-10-02 23:05:46.455 [main] INFO  utils.TestLogger - ? SUCCESS: Message appeared
+2025-10-02 23:05:46.456 [main] INFO  utils.TestLogger - STEP 14: Getting message from message div
+2025-10-02 23:05:46.484 [main] INFO  utils.TestLogger - INFO: Message: Invalid username or password. Try: admin/password123
+2025-10-02 23:05:46.484 [main] INFO  utils.TestLogger - INFO: Actual error message: Invalid username or password. Try: admin/password123
+2025-10-02 23:05:46.484 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Appropriate error message displayed for invalid password
+2025-10-02 23:05:46.484 [main] INFO  utils.TestLogger - ? SUCCESS: Test completed successfully - Invalid password properly rejected
+2025-10-02 23:05:46.486 [main] INFO  utils.TestLogger - STEP 15: Closing WebDriver
+2025-10-02 23:05:46.640 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver closed successfully
+2025-10-02 23:05:46.640 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:46.640 [main] INFO  utils.TestLogger - TEST COMPLETED: testLoginWithInvalidPassword - STATUS: PASSED
+2025-10-02 23:05:46.640 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:46.641 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:46.641 [main] INFO  utils.TestLogger - STARTING TEST: testLoginWithBothInvalidCredentials
+2025-10-02 23:05:46.641 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:46.641 [main] INFO  utils.TestLogger - STEP 1: Setting up WebDriver
+2025-10-02 23:05:46.641 [main] INFO  utils.TestLogger - INFO: Initializing chrome driver
+2025-10-02 23:05:47.266 [main] INFO  utils.TestLogger - INFO: Configuring WebDriver timeouts and settings
+2025-10-02 23:05:47.277 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver configuration completed
+2025-10-02 23:05:47.277 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver setup completed successfully
+2025-10-02 23:05:47.278 [main] INFO  utils.TestLogger - STEP 2: Starting test: Login with both invalid credentials
+2025-10-02 23:05:47.278 [main] INFO  utils.TestLogger - STEP 3: Navigating to login page
+2025-10-02 23:05:47.278 [main] INFO  utils.TestLogger - NAVIGATION: Opening URL - file:///D:/AutomationTestHealer/AutomationTest/../Example/index.html
+2025-10-02 23:05:47.348 [main] INFO  utils.TestLogger - ? SUCCESS: Successfully navigated to login page
+2025-10-02 23:05:47.349 [main] INFO  utils.TestLogger - INFO: LoginPage object initialized
+2025-10-02 23:05:47.349 [main] INFO  utils.TestLogger - STEP 4: Verifying login page is loaded
+2025-10-02 23:05:47.349 [main] INFO  utils.TestLogger - STEP 5: Verifying if login page is loaded
+2025-10-02 23:05:47.393 [main] INFO  utils.TestLogger - ? SUCCESS: Login page is loaded successfully
+2025-10-02 23:05:47.393 [main] INFO  utils.TestLogger - STEP 6: Attempting login with both invalid credentials
+2025-10-02 23:05:47.393 [main] INFO  utils.TestLogger - STEP 7: Performing login with username: wronguser
+2025-10-02 23:05:47.393 [main] INFO  utils.TestLogger - STEP 8: Entering username: wronguser
+2025-10-02 23:05:47.548 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'username field'
+2025-10-02 23:05:47.548 [main] INFO  utils.TestLogger - ? SUCCESS: Username entered successfully
+2025-10-02 23:05:47.548 [main] INFO  utils.TestLogger - STEP 9: Entering password
+2025-10-02 23:05:47.693 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'password field'
+2025-10-02 23:05:47.693 [main] INFO  utils.TestLogger - ? SUCCESS: Password entered successfully
+2025-10-02 23:05:47.693 [main] INFO  utils.TestLogger - STEP 10: Clicking login button
+2025-10-02 23:05:47.824 [main] INFO  utils.TestLogger - ACTION: Click on element 'login button'
+2025-10-02 23:05:47.824 [main] INFO  utils.TestLogger - ? SUCCESS: Login button clicked successfully
+2025-10-02 23:05:47.824 [main] INFO  utils.TestLogger - ? SUCCESS: Login action completed
+2025-10-02 23:05:47.824 [main] INFO  utils.TestLogger - STEP 11: Waiting for error message
+2025-10-02 23:05:47.824 [main] INFO  utils.TestLogger - INFO: Waiting for 2 seconds
+2025-10-02 23:05:49.829 [main] INFO  utils.TestLogger - STEP 12: Verifying error message is displayed
+2025-10-02 23:05:49.829 [main] INFO  utils.TestLogger - STEP 13: Waiting for message to appear
+2025-10-02 23:05:49.850 [main] INFO  utils.TestLogger - ? SUCCESS: Message appeared
+2025-10-02 23:05:49.850 [main] INFO  utils.TestLogger - STEP 14: Getting message from message div
+2025-10-02 23:05:49.884 [main] INFO  utils.TestLogger - INFO: Message: Invalid username or password. Try: admin/password123
+2025-10-02 23:05:49.884 [main] INFO  utils.TestLogger - INFO: Actual error message: Invalid username or password. Try: admin/password123
+2025-10-02 23:05:49.884 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Appropriate error message displayed for both invalid credentials
+2025-10-02 23:05:49.884 [main] INFO  utils.TestLogger - ? SUCCESS: Test completed successfully - Both invalid credentials properly rejected
+2025-10-02 23:05:49.885 [main] INFO  utils.TestLogger - STEP 15: Closing WebDriver
+2025-10-02 23:05:50.034 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver closed successfully
+2025-10-02 23:05:50.034 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:50.034 [main] INFO  utils.TestLogger - TEST COMPLETED: testLoginWithBothInvalidCredentials - STATUS: PASSED
+2025-10-02 23:05:50.034 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:50.035 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:50.035 [main] INFO  utils.TestLogger - STARTING TEST: testLoginWithEmptyUsername
+2025-10-02 23:05:50.035 [main] INFO  utils.TestLogger - ========================================
+2025-10-02 23:05:50.035 [main] INFO  utils.TestLogger - STEP 1: Setting up WebDriver
+2025-10-02 23:05:50.035 [main] INFO  utils.TestLogger - INFO: Initializing chrome driver
+2025-10-02 23:05:50.683 [main] INFO  utils.TestLogger - INFO: Configuring WebDriver timeouts and settings
+2025-10-02 23:05:50.696 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver configuration completed
+2025-10-02 23:05:50.696 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver setup completed successfully
+2025-10-02 23:05:50.697 [main] INFO  utils.TestLogger - STEP 2: Starting test: Login with empty username
+2025-10-02 23:05:50.697 [main] INFO  utils.TestLogger - STEP 3: Navigating to login page
+2025-10-02 23:05:50.697 [main] INFO  utils.TestLogger - NAVIGATION: Opening URL - file:///D:/AutomationTestHealer/AutomationTest/../Example/index.html
+2025-10-02 23:05:50.744 [main] INFO  utils.TestLogger - ? SUCCESS: Successfully navigated to login page
+2025-10-02 23:05:50.746 [main] INFO  utils.TestLogger - INFO: LoginPage object initialized
+2025-10-02 23:05:50.746 [main] INFO  utils.TestLogger - STEP 4: Verifying login page is loaded
+2025-10-02 23:05:50.746 [main] INFO  utils.TestLogger - STEP 5: Verifying if login page is loaded
+2025-10-02 23:05:50.799 [main] INFO  utils.TestLogger - ? SUCCESS: Login page is loaded successfully
+2025-10-02 23:05:50.799 [main] INFO  utils.TestLogger - STEP 6: Attempting login with empty username
+2025-10-02 23:05:50.799 [main] INFO  utils.TestLogger - STEP 7: Entering username: 
+2025-10-02 23:05:50.942 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'username field'
+2025-10-02 23:05:50.942 [main] INFO  utils.TestLogger - ? SUCCESS: Username entered successfully
+2025-10-02 23:05:50.943 [main] INFO  utils.TestLogger - STEP 8: Entering password
+2025-10-02 23:05:51.082 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'password field'
+2025-10-02 23:05:51.082 [main] INFO  utils.TestLogger - ? SUCCESS: Password entered successfully
+2025-10-02 23:05:51.082 [main] INFO  utils.TestLogger - STEP 9: Clicking login button
+2025-10-02 23:05:51.235 [main] INFO  utils.TestLogger - ACTION: Click on element 'login button'
+2025-10-02 23:05:51.235 [main] INFO  utils.TestLogger - ? SUCCESS: Login button clicked successfully
+2025-10-02 23:05:51.235 [main] INFO  utils.TestLogger - STEP 10: Waiting for validation message
+2025-10-02 23:05:51.235 [main] INFO  utils.TestLogger - INFO: Waiting for 2 seconds
+2025-10-02 23:05:53.242 [main] INFO  utils.TestLogger - STEP 11: Verifying validation message is displayed
+2025-10-02 23:05:53.242 [main] INFO  utils.TestLogger - STEP 12: Waiting for message to appear
+2025-10-02 23:05:53.262 [main] INFO  utils.TestLogger - ? SUCCESS: Message appeared
+2025-10-02 23:05:53.262 [main] INFO  utils.TestLogger - STEP 13: Getting message from message div
+2025-10-02 23:05:53.293 [main] INFO  utils.TestLogger - INFO: Message: Demo credentials: admin/password123 or user/user123
+2025-10-02 23:05:53.293 [main] INFO  utils.TestLogger - INFO: Actual validation message: Demo credentials: admin/password123 or user/user123
+2025-10-02 23:05:53.302 [main] INFO  utils.TestLogger - STEP 14: Test failed - capturing screenshot
