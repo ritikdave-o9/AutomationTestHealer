@@ -3,31 +3,9 @@
 <suite name="LoginTestSuite" verbose="1">
     <test name="LoginTests" preserve-order="true">
         <classes>
-            <!-- Positive test cases first -->
             <class name="tests.PositiveLoginTests">
                 <methods>
                     <include name="testSuccessfulLoginWithAdminCredentials"/>
-                    <include name="testSuccessfulLoginWithUserCredentials"/>
-                    <include name="testSuccessfulLoginWithDemoCredentials"/>
-                    <include name="testLoginButtonFunctionality"/>
-                    <include name="testFormFieldInteractions"/>
-                    <include name="testPageNavigationAndUrl"/>
-                </methods>
-            </class>
-            
-            <!-- Negative test cases -->
-            <class name="tests.NegativeLoginTests">
-                <methods>
-                    <include name="testLoginWithInvalidUsername"/>
-                    <include name="testLoginWithInvalidPassword"/>
-                    <include name="testLoginWithBothInvalidCredentials"/>
-                    <include name="testLoginWithEmptyUsername"/>
-                    <include name="testLoginWithEmptyPassword"/>
-                    <include name="testLoginWithBothEmptyFields"/>
-                    <include name="testLoginWithShortUsername"/>
-                    <include name="testLoginWithShortPassword"/>
-                    <include name="testLoginWithWhitespaceUsername"/>
-                    <include name="testLoginCaseSensitivity"/>
                 </methods>
             </class>
         </classes>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [LoginTestSuite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="LoginTests(failed)" verbose="0">
+    <classes>
+      <class name="tests.NegativeLoginTests">
+        <methods>
+          <include name="testLoginWithEmptyPassword"/>
+          <include name="testLoginWithShortPassword"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="testLoginWithWhitespaceUsername"/>
+          <include name="testLoginWithShortUsername"/>
+          <include name="testLoginWithEmptyUsername"/>
+          <include name="testLoginWithBothEmptyFields"/>
+        </methods>
+      </class> <!-- tests.NegativeLoginTests -->
+      <class name="tests.PositiveLoginTests">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="testLoginButtonFunctionality"/>
+        </methods>
+      </class> <!-- tests.PositiveLoginTests -->
+    </classes>
+  </test> <!-- LoginTests(failed) -->
+</suite> <!-- Failed suite [LoginTestSuite] -->
