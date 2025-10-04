@@ -1,48 +1,48 @@
-2025-10-04 17:04:18.390 [main] INFO  utils.TestLogger - ========================================
-2025-10-04 17:04:18.398 [main] INFO  utils.TestLogger - STARTING TEST: testSuccessfulLoginWithAdminCredentials
-2025-10-04 17:04:18.399 [main] INFO  utils.TestLogger - ========================================
-2025-10-04 17:04:18.399 [main] INFO  utils.TestLogger - STEP 1: Setting up WebDriver
-2025-10-04 17:04:18.399 [main] INFO  utils.TestLogger - INFO: Initializing chrome driver
-2025-10-04 17:04:19.769 [main] INFO  utils.TestLogger - INFO: Configuring WebDriver timeouts and settings
-2025-10-04 17:04:19.791 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver configuration completed
-2025-10-04 17:04:19.792 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver setup completed successfully
-2025-10-04 17:04:19.795 [main] INFO  utils.TestLogger - STEP 2: Starting test: Successful login with admin credentials
-2025-10-04 17:04:19.795 [main] INFO  utils.TestLogger - STEP 3: Navigating to login page
-2025-10-04 17:04:19.795 [main] INFO  utils.TestLogger - NAVIGATION: Opening URL - file:///D:/AutomationTestHealer/AutomationTest/../Example/index.html
-2025-10-04 17:04:19.856 [main] INFO  utils.TestLogger - ? SUCCESS: Successfully navigated to login page
-2025-10-04 17:04:19.876 [main] INFO  utils.TestLogger - INFO: LoginPage object initialized
-2025-10-04 17:04:19.877 [main] INFO  utils.TestLogger - STEP 4: Verifying login page is loaded
-2025-10-04 17:04:19.879 [main] INFO  utils.TestLogger - STEP 5: Verifying if login page is loaded
-2025-10-04 17:04:19.961 [main] INFO  utils.TestLogger - ? SUCCESS: Login page is loaded successfully
-2025-10-04 17:04:19.964 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Login page is loaded
-2025-10-04 17:04:19.965 [main] INFO  utils.TestLogger - STEP 6: Verifying login page title
-2025-10-04 17:04:19.966 [main] INFO  utils.TestLogger - STEP 7: Getting login page title
-2025-10-04 17:04:20.021 [main] INFO  utils.TestLogger - INFO: Login title: Login
-2025-10-04 17:04:20.022 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Page title is correct: Login
-2025-10-04 17:04:20.022 [main] INFO  utils.TestLogger - STEP 8: Performing login with valid admin credentials
-2025-10-04 17:04:20.022 [main] INFO  utils.TestLogger - STEP 9: Performing login with username: admin
-2025-10-04 17:04:20.022 [main] INFO  utils.TestLogger - STEP 10: Entering username: admin
-2025-10-04 17:04:20.161 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'username field'
-2025-10-04 17:04:20.161 [main] INFO  utils.TestLogger - ? SUCCESS: Username entered successfully
-2025-10-04 17:04:20.161 [main] INFO  utils.TestLogger - STEP 11: Entering password
-2025-10-04 17:04:20.270 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'password field'
-2025-10-04 17:04:20.270 [main] INFO  utils.TestLogger - ? SUCCESS: Password entered successfully
-2025-10-04 17:04:20.271 [main] INFO  utils.TestLogger - STEP 12: Clicking login button
-2025-10-04 17:04:20.360 [main] INFO  utils.TestLogger - ACTION: Click on element 'login button'
-2025-10-04 17:04:20.361 [main] INFO  utils.TestLogger - ? SUCCESS: Login button clicked successfully
-2025-10-04 17:04:20.361 [main] INFO  utils.TestLogger - ? SUCCESS: Login action completed
-2025-10-04 17:04:20.361 [main] INFO  utils.TestLogger - STEP 13: Waiting for login process to complete
-2025-10-04 17:04:20.362 [main] INFO  utils.TestLogger - INFO: Waiting for 2 seconds
-2025-10-04 17:04:22.365 [main] INFO  utils.TestLogger - STEP 14: Verifying login success message
-2025-10-04 17:04:22.365 [main] INFO  utils.TestLogger - STEP 15: Waiting for message to appear
-2025-10-04 17:04:22.383 [main] INFO  utils.TestLogger - ? SUCCESS: Message appeared
-2025-10-04 17:04:22.383 [main] INFO  utils.TestLogger - STEP 16: Getting message from message div
-2025-10-04 17:04:22.416 [main] INFO  utils.TestLogger - INFO: Message: Login successful! Redirecting...
-2025-10-04 17:04:22.416 [main] INFO  utils.TestLogger - INFO: Actual message received: Login successful! Redirecting...
-2025-10-04 17:04:22.416 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Login success message is displayed
-2025-10-04 17:04:22.417 [main] INFO  utils.TestLogger - ? SUCCESS: Test completed successfully - Admin login working correctly
-2025-10-04 17:04:22.418 [main] INFO  utils.TestLogger - STEP 17: Closing WebDriver
-2025-10-04 17:04:22.582 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver closed successfully
-2025-10-04 17:04:22.583 [main] INFO  utils.TestLogger - ========================================
-2025-10-04 17:04:22.583 [main] INFO  utils.TestLogger - TEST COMPLETED: testSuccessfulLoginWithAdminCredentials - STATUS: PASSED
-2025-10-04 17:04:22.583 [main] INFO  utils.TestLogger - ========================================
+2025-10-04 17:53:44.239 [main] INFO  utils.TestLogger - ========================================
+2025-10-04 17:53:44.246 [main] INFO  utils.TestLogger - STARTING TEST: testSuccessfulLoginWithAdminCredentials
+2025-10-04 17:53:44.247 [main] INFO  utils.TestLogger - ========================================
+2025-10-04 17:53:44.247 [main] INFO  utils.TestLogger - STEP 1: Setting up WebDriver
+2025-10-04 17:53:44.247 [main] INFO  utils.TestLogger - INFO: Initializing chrome driver
+2025-10-04 17:53:46.169 [main] INFO  utils.TestLogger - INFO: Configuring WebDriver timeouts and settings
+2025-10-04 17:53:46.193 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver configuration completed
+2025-10-04 17:53:46.193 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver setup completed successfully
+2025-10-04 17:53:46.197 [main] INFO  utils.TestLogger - STEP 2: Starting test: Successful login with admin credentials
+2025-10-04 17:53:46.197 [main] INFO  utils.TestLogger - STEP 3: Navigating to login page
+2025-10-04 17:53:46.197 [main] INFO  utils.TestLogger - NAVIGATION: Opening URL - file:///D:/AutomationTestHealer/AutomationTest/../Example/index.html
+2025-10-04 17:53:46.294 [main] INFO  utils.TestLogger - ? SUCCESS: Successfully navigated to login page
+2025-10-04 17:53:46.322 [main] INFO  utils.TestLogger - INFO: LoginPage object initialized
+2025-10-04 17:53:46.322 [main] INFO  utils.TestLogger - STEP 4: Verifying login page is loaded
+2025-10-04 17:53:46.322 [main] INFO  utils.TestLogger - STEP 5: Verifying if login page is loaded
+2025-10-04 17:53:46.400 [main] INFO  utils.TestLogger - ? SUCCESS: Login page is loaded successfully
+2025-10-04 17:53:46.403 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Login page is loaded
+2025-10-04 17:53:46.403 [main] INFO  utils.TestLogger - STEP 6: Verifying login page title
+2025-10-04 17:53:46.404 [main] INFO  utils.TestLogger - STEP 7: Getting login page title
+2025-10-04 17:53:46.456 [main] INFO  utils.TestLogger - INFO: Login title: Login
+2025-10-04 17:53:46.456 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Page title is correct: Login
+2025-10-04 17:53:46.457 [main] INFO  utils.TestLogger - STEP 8: Performing login with valid admin credentials
+2025-10-04 17:53:46.457 [main] INFO  utils.TestLogger - STEP 9: Performing login with username: admin
+2025-10-04 17:53:46.457 [main] INFO  utils.TestLogger - STEP 10: Entering username: admin
+2025-10-04 17:53:46.610 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'username field'
+2025-10-04 17:53:46.610 [main] INFO  utils.TestLogger - ? SUCCESS: Username entered successfully
+2025-10-04 17:53:46.610 [main] INFO  utils.TestLogger - STEP 11: Entering password
+2025-10-04 17:53:46.745 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'password field'
+2025-10-04 17:53:46.746 [main] INFO  utils.TestLogger - ? SUCCESS: Password entered successfully
+2025-10-04 17:53:46.746 [main] INFO  utils.TestLogger - STEP 12: Clicking login button
+2025-10-04 17:53:46.858 [main] INFO  utils.TestLogger - ACTION: Click on element 'login button'
+2025-10-04 17:53:46.859 [main] INFO  utils.TestLogger - ? SUCCESS: Login button clicked successfully
+2025-10-04 17:53:46.859 [main] INFO  utils.TestLogger - ? SUCCESS: Login action completed
+2025-10-04 17:53:46.859 [main] INFO  utils.TestLogger - STEP 13: Waiting for login process to complete
+2025-10-04 17:53:46.859 [main] INFO  utils.TestLogger - INFO: Waiting for 2 seconds
+2025-10-04 17:53:48.871 [main] INFO  utils.TestLogger - STEP 14: Verifying login success message
+2025-10-04 17:53:48.871 [main] INFO  utils.TestLogger - STEP 15: Waiting for message to appear
+2025-10-04 17:53:48.898 [main] INFO  utils.TestLogger - ? SUCCESS: Message appeared
+2025-10-04 17:53:48.898 [main] INFO  utils.TestLogger - STEP 16: Getting message from message div
+2025-10-04 17:53:48.931 [main] INFO  utils.TestLogger - INFO: Message: Login successful! Redirecting...
+2025-10-04 17:53:48.931 [main] INFO  utils.TestLogger - INFO: Actual message received: Login successful! Redirecting...
+2025-10-04 17:53:48.932 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Login success message is displayed
+2025-10-04 17:53:48.932 [main] INFO  utils.TestLogger - ? SUCCESS: Test completed successfully - Admin login working correctly
+2025-10-04 17:53:48.940 [main] INFO  utils.TestLogger - STEP 17: Closing WebDriver
+2025-10-04 17:53:49.162 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver closed successfully
+2025-10-04 17:53:49.163 [main] INFO  utils.TestLogger - ========================================
+2025-10-04 17:53:49.163 [main] INFO  utils.TestLogger - TEST COMPLETED: testSuccessfulLoginWithAdminCredentials - STATUS: PASSED
+2025-10-04 17:53:49.163 [main] INFO  utils.TestLogger - ========================================

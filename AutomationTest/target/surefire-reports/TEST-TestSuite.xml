@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="5.041" tests="1" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="5.835" tests="1" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="17"/>
     <property name="webdriver.chrome.driver" value="C:\Users\ritikdave\.cache\selenium\chromedriver\win64\140.0.7339.207\chromedriver.exe"/>
@@ -16,7 +16,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="IN"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Microsoft\jdk-17.0.15.6-hotspot\bin"/>
-    <property name="sun.java.command" value="C:\Users\ritikdave\AppData\Local\Temp\surefire1187621962835568783\surefirebooter-20251004170417255_3.jar C:\Users\ritikdave\AppData\Local\Temp\surefire1187621962835568783 2025-10-04T17-04-17_065-jvmRun1 surefire-20251004170417255_1tmp surefire_0-20251004170417255_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\ritikdave\AppData\Local\Temp\surefire16228398278241280588\surefirebooter-20251004175343101_3.jar C:\Users\ritikdave\AppData\Local\Temp\surefire16228398278241280588 2025-10-04T17-53-42_868-jvmRun1 surefire-20251004175343101_1tmp surefire_0-20251004175343101_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="D:\AutomationTestHealer\AutomationTest\target\test-classes;D:\AutomationTestHealer\AutomationTest\target\classes;C:\Users\ritikdave\.m2\repository\org\seleniumhq\selenium\selenium-java\4.15.0\selenium-java-4.15.0.jar;C:\Users\ritikdave\.m2\repository\org\seleniumhq\selenium\selenium-api\4.15.0\selenium-api-4.15.0.jar;C:\Users\ritikdave\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.15.0\selenium-chrome-driver-4.15.0.jar;C:\Users\ritikdave\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\ritikdave\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.15.0\selenium-chromium-driver-4.15.0.jar;C:\Users\ritikdave\.m2\repository\org\seleniumhq\selenium\selenium-json\4.15.0\selenium-json-4.15.0.jar;C:\Users\ritikdave\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.15.0\selenium-manager-4.15.0.jar;C:\Users\ritikdave\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v117\4.15.0\selenium-devtools-v117-4.15.0.jar;C:\Users\ritikdave\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v118\4.15.0\selenium-devtools-v118-4.15.0.jar;C:\Users\ritikdave\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v119\4.15.0\selenium-devtools-v119-4.15.0.jar;C:\Users\ritikdave\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.15.0\selenium-devtools-v85-4.15.0.jar;C:\Users\ritikdave\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.15.0\selenium-edge-driver-4.15.0.jar;C:\Users\ritikdave\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.15.0\selenium-firefox-driver-4.15.0.jar;C:\Users\ritikdave\.m2\repository\org\seleniumhq\selenium\selenium-http\4.15.0\selenium-http-4.15.0.jar;C:\Users\ritikdave\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\ritikdave\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.15.0\selenium-ie-driver-4.15.0.jar;C:\Users\ritikdave\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.15.0\selenium-remote-driver-4.15.0.jar;C:\Users\ritikdave\.m2\repository\com\google\guava\guava\32.1.2-jre\guava-32.1.2-jre.jar;C:\Users\ritikdave\.m2\repository\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;C:\Users\ritikdave\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\ritikdave\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\ritikdave\.m2\repository\org\checkerframework\checker-qual\3.33.0\checker-qual-3.33.0.jar;C:\Users\ritikdave\.m2\repository\com\google\errorprone\error_prone_annotations\2.18.0\error_prone_annotations-2.18.0.jar;C:\Users\ritikdave\.m2\repository\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;C:\Users\ritikdave\.m2\repository\io\opentelemetry\opentelemetry-api\1.28.0\opentelemetry-api-1.28.0.jar;C:\Users\ritikdave\.m2\repository\io\opentelemetry\opentelemetry-context\1.28.0\opentelemetry-context-1.28.0.jar;C:\Users\ritikdave\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.28.0\opentelemetry-exporter-logging-1.28.0.jar;C:\Users\ritikdave\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.28.0\opentelemetry-sdk-metrics-1.28.0.jar;C:\Users\ritikdave\.m2\repository\io\opentelemetry\opentelemetry-extension-incubator\1.28.0-alpha\opentelemetry-extension-incubator-1.28.0-alpha.jar;C:\Users\ritikdave\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.28.0\opentelemetry-sdk-logs-1.28.0.jar;C:\Users\ritikdave\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.28.0\opentelemetry-sdk-common-1.28.0.jar;C:\Users\ritikdave\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.28.0\opentelemetry-sdk-extension-autoconfigure-spi-1.28.0.jar;C:\Users\ritikdave\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.28.0\opentelemetry-sdk-extension-autoconfigure-1.28.0.jar;C:\Users\ritikdave\.m2\repository\io\opentelemetry\opentelemetry-api-events\1.28.0-alpha\opentelemetry-api-events-1.28.0-alpha.jar;C:\Users\ritikdave\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.28.0\opentelemetry-sdk-trace-1.28.0.jar;C:\Users\ritikdave\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.28.0\opentelemetry-sdk-1.28.0.jar;C:\Users\ritikdave\.m2\repository\io\opentelemetry\opentelemetry-semconv\1.28.0-alpha\opentelemetry-semconv-1.28.0-alpha.jar;C:\Users\ritikdave\.m2\repository\net\bytebuddy\byte-buddy\1.14.5\byte-buddy-1.14.5.jar;C:\Users\ritikdave\.m2\repository\org\seleniumhq\selenium\selenium-os\4.15.0\selenium-os-4.15.0.jar;C:\Users\ritikdave\.m2\repository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;C:\Users\ritikdave\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.15.0\selenium-safari-driver-4.15.0.jar;C:\Users\ritikdave\.m2\repository\org\seleniumhq\selenium\selenium-support\4.15.0\selenium-support-4.15.0.jar;C:\Users\ritikdave\.m2\repository\io\github\bonigarcia\webdrivermanager\5.6.2\webdrivermanager-5.6.2.jar;C:\Users\ritikdave\.m2\repository\org\slf4j\slf4j-api\2.0.9\slf4j-api-2.0.9.jar;C:\Users\ritikdave\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\ritikdave\.m2\repository\com\github\docker-java\docker-java\3.3.4\docker-java-3.3.4.jar;C:\Users\ritikdave\.m2\repository\com\github\docker-java\docker-java-core\3.3.4\docker-java-core-3.3.4.jar;C:\Users\ritikdave\.m2\repository\com\github\docker-java\docker-java-api\3.3.4\docker-java-api-3.3.4.jar;C:\Users\ritikdave\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.10.3\jackson-annotations-2.10.3.jar;C:\Users\ritikdave\.m2\repository\commons-io\commons-io\2.13.0\commons-io-2.13.0.jar;C:\Users\ritikdave\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.10.3\jackson-databind-2.10.3.jar;C:\Users\ritikdave\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.10.3\jackson-core-2.10.3.jar;C:\Users\ritikdave\.m2\repository\org\bouncycastle\bcpkix-jdk18on\1.76\bcpkix-jdk18on-1.76.jar;C:\Users\ritikdave\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.76\bcprov-jdk18on-1.76.jar;C:\Users\ritikdave\.m2\repository\org\bouncycastle\bcutil-jdk18on\1.76\bcutil-jdk18on-1.76.jar;C:\Users\ritikdave\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\ritikdave\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.3.4\docker-java-transport-httpclient5-3.3.4.jar;C:\Users\ritikdave\.m2\repository\com\github\docker-java\docker-java-transport\3.3.4\docker-java-transport-3.3.4.jar;C:\Users\ritikdave\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\ritikdave\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\ritikdave\.m2\repository\org\apache\commons\commons-lang3\3.13.0\commons-lang3-3.13.0.jar;C:\Users\ritikdave\.m2\repository\org\apache\commons\commons-compress\1.24.0\commons-compress-1.24.0.jar;C:\Users\ritikdave\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\ritikdave\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\ritikdave\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\ritikdave\.m2\repository\org\testng\testng\7.8.0\testng-7.8.0.jar;C:\Users\ritikdave\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\ritikdave\.m2\repository\org\webjars\jquery\3.6.1\jquery-3.6.1.jar;C:\Users\ritikdave\.m2\repository\org\apache\logging\log4j\log4j-core\2.21.1\log4j-core-2.21.1.jar;C:\Users\ritikdave\.m2\repository\org\apache\logging\log4j\log4j-api\2.21.1\log4j-api-2.21.1.jar;C:\Users\ritikdave\.m2\repository\com\aventstack\extentreports\5.1.1\extentreports-5.1.1.jar;C:\Users\ritikdave\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\ritikdave\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\ritikdave\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\ritikdave\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -31,7 +31,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\ritikdave\AppData\Local\Temp\surefire1187621962835568783\surefirebooter-20251004170417255_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\ritikdave\AppData\Local\Temp\surefire16228398278241280588\surefirebooter-20251004175343101_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="17.0.15+6-LTS"/>
@@ -59,57 +59,57 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="61.0"/>
   </properties>
-  <testcase name="testSuccessfulLoginWithAdminCredentials" classname="tests.PositiveLoginTests" time="2.623">
-    <system-out><![CDATA[2025-10-04 17:04:18.390 [main] INFO  utils.TestLogger - ========================================
-2025-10-04 17:04:18.398 [main] INFO  utils.TestLogger - STARTING TEST: testSuccessfulLoginWithAdminCredentials
-2025-10-04 17:04:18.399 [main] INFO  utils.TestLogger - ========================================
-2025-10-04 17:04:18.399 [main] INFO  utils.TestLogger - STEP 1: Setting up WebDriver
-2025-10-04 17:04:18.399 [main] INFO  utils.TestLogger - INFO: Initializing chrome driver
-2025-10-04 17:04:19.769 [main] INFO  utils.TestLogger - INFO: Configuring WebDriver timeouts and settings
-2025-10-04 17:04:19.791 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver configuration completed
-2025-10-04 17:04:19.792 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver setup completed successfully
-2025-10-04 17:04:19.795 [main] INFO  utils.TestLogger - STEP 2: Starting test: Successful login with admin credentials
-2025-10-04 17:04:19.795 [main] INFO  utils.TestLogger - STEP 3: Navigating to login page
-2025-10-04 17:04:19.795 [main] INFO  utils.TestLogger - NAVIGATION: Opening URL - file:///D:/AutomationTestHealer/AutomationTest/../Example/index.html
-2025-10-04 17:04:19.856 [main] INFO  utils.TestLogger - ? SUCCESS: Successfully navigated to login page
-2025-10-04 17:04:19.876 [main] INFO  utils.TestLogger - INFO: LoginPage object initialized
-2025-10-04 17:04:19.877 [main] INFO  utils.TestLogger - STEP 4: Verifying login page is loaded
-2025-10-04 17:04:19.879 [main] INFO  utils.TestLogger - STEP 5: Verifying if login page is loaded
-2025-10-04 17:04:19.961 [main] INFO  utils.TestLogger - ? SUCCESS: Login page is loaded successfully
-2025-10-04 17:04:19.964 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Login page is loaded
-2025-10-04 17:04:19.965 [main] INFO  utils.TestLogger - STEP 6: Verifying login page title
-2025-10-04 17:04:19.966 [main] INFO  utils.TestLogger - STEP 7: Getting login page title
-2025-10-04 17:04:20.021 [main] INFO  utils.TestLogger - INFO: Login title: Login
-2025-10-04 17:04:20.022 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Page title is correct: Login
-2025-10-04 17:04:20.022 [main] INFO  utils.TestLogger - STEP 8: Performing login with valid admin credentials
-2025-10-04 17:04:20.022 [main] INFO  utils.TestLogger - STEP 9: Performing login with username: admin
-2025-10-04 17:04:20.022 [main] INFO  utils.TestLogger - STEP 10: Entering username: admin
-2025-10-04 17:04:20.161 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'username field'
-2025-10-04 17:04:20.161 [main] INFO  utils.TestLogger - ? SUCCESS: Username entered successfully
-2025-10-04 17:04:20.161 [main] INFO  utils.TestLogger - STEP 11: Entering password
-2025-10-04 17:04:20.270 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'password field'
-2025-10-04 17:04:20.270 [main] INFO  utils.TestLogger - ? SUCCESS: Password entered successfully
-2025-10-04 17:04:20.271 [main] INFO  utils.TestLogger - STEP 12: Clicking login button
-2025-10-04 17:04:20.360 [main] INFO  utils.TestLogger - ACTION: Click on element 'login button'
-2025-10-04 17:04:20.361 [main] INFO  utils.TestLogger - ? SUCCESS: Login button clicked successfully
-2025-10-04 17:04:20.361 [main] INFO  utils.TestLogger - ? SUCCESS: Login action completed
-2025-10-04 17:04:20.361 [main] INFO  utils.TestLogger - STEP 13: Waiting for login process to complete
-2025-10-04 17:04:20.362 [main] INFO  utils.TestLogger - INFO: Waiting for 2 seconds
-2025-10-04 17:04:22.365 [main] INFO  utils.TestLogger - STEP 14: Verifying login success message
-2025-10-04 17:04:22.365 [main] INFO  utils.TestLogger - STEP 15: Waiting for message to appear
-2025-10-04 17:04:22.383 [main] INFO  utils.TestLogger - ? SUCCESS: Message appeared
-2025-10-04 17:04:22.383 [main] INFO  utils.TestLogger - STEP 16: Getting message from message div
-2025-10-04 17:04:22.416 [main] INFO  utils.TestLogger - INFO: Message: Login successful! Redirecting...
-2025-10-04 17:04:22.416 [main] INFO  utils.TestLogger - INFO: Actual message received: Login successful! Redirecting...
-2025-10-04 17:04:22.416 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Login success message is displayed
-2025-10-04 17:04:22.417 [main] INFO  utils.TestLogger - ? SUCCESS: Test completed successfully - Admin login working correctly
+  <testcase name="testSuccessfulLoginWithAdminCredentials" classname="tests.PositiveLoginTests" time="2.742">
+    <system-out><![CDATA[2025-10-04 17:53:44.239 [main] INFO  utils.TestLogger - ========================================
+2025-10-04 17:53:44.246 [main] INFO  utils.TestLogger - STARTING TEST: testSuccessfulLoginWithAdminCredentials
+2025-10-04 17:53:44.247 [main] INFO  utils.TestLogger - ========================================
+2025-10-04 17:53:44.247 [main] INFO  utils.TestLogger - STEP 1: Setting up WebDriver
+2025-10-04 17:53:44.247 [main] INFO  utils.TestLogger - INFO: Initializing chrome driver
+2025-10-04 17:53:46.169 [main] INFO  utils.TestLogger - INFO: Configuring WebDriver timeouts and settings
+2025-10-04 17:53:46.193 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver configuration completed
+2025-10-04 17:53:46.193 [main] INFO  utils.TestLogger - ? SUCCESS: WebDriver setup completed successfully
+2025-10-04 17:53:46.197 [main] INFO  utils.TestLogger - STEP 2: Starting test: Successful login with admin credentials
+2025-10-04 17:53:46.197 [main] INFO  utils.TestLogger - STEP 3: Navigating to login page
+2025-10-04 17:53:46.197 [main] INFO  utils.TestLogger - NAVIGATION: Opening URL - file:///D:/AutomationTestHealer/AutomationTest/../Example/index.html
+2025-10-04 17:53:46.294 [main] INFO  utils.TestLogger - ? SUCCESS: Successfully navigated to login page
+2025-10-04 17:53:46.322 [main] INFO  utils.TestLogger - INFO: LoginPage object initialized
+2025-10-04 17:53:46.322 [main] INFO  utils.TestLogger - STEP 4: Verifying login page is loaded
+2025-10-04 17:53:46.322 [main] INFO  utils.TestLogger - STEP 5: Verifying if login page is loaded
+2025-10-04 17:53:46.400 [main] INFO  utils.TestLogger - ? SUCCESS: Login page is loaded successfully
+2025-10-04 17:53:46.403 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Login page is loaded
+2025-10-04 17:53:46.403 [main] INFO  utils.TestLogger - STEP 6: Verifying login page title
+2025-10-04 17:53:46.404 [main] INFO  utils.TestLogger - STEP 7: Getting login page title
+2025-10-04 17:53:46.456 [main] INFO  utils.TestLogger - INFO: Login title: Login
+2025-10-04 17:53:46.456 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Page title is correct: Login
+2025-10-04 17:53:46.457 [main] INFO  utils.TestLogger - STEP 8: Performing login with valid admin credentials
+2025-10-04 17:53:46.457 [main] INFO  utils.TestLogger - STEP 9: Performing login with username: admin
+2025-10-04 17:53:46.457 [main] INFO  utils.TestLogger - STEP 10: Entering username: admin
+2025-10-04 17:53:46.610 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'username field'
+2025-10-04 17:53:46.610 [main] INFO  utils.TestLogger - ? SUCCESS: Username entered successfully
+2025-10-04 17:53:46.610 [main] INFO  utils.TestLogger - STEP 11: Entering password
+2025-10-04 17:53:46.745 [main] INFO  utils.TestLogger - ACTION: Enter text on element 'password field'
+2025-10-04 17:53:46.746 [main] INFO  utils.TestLogger - ? SUCCESS: Password entered successfully
+2025-10-04 17:53:46.746 [main] INFO  utils.TestLogger - STEP 12: Clicking login button
+2025-10-04 17:53:46.858 [main] INFO  utils.TestLogger - ACTION: Click on element 'login button'
+2025-10-04 17:53:46.859 [main] INFO  utils.TestLogger - ? SUCCESS: Login button clicked successfully
+2025-10-04 17:53:46.859 [main] INFO  utils.TestLogger - ? SUCCESS: Login action completed
+2025-10-04 17:53:46.859 [main] INFO  utils.TestLogger - STEP 13: Waiting for login process to complete
+2025-10-04 17:53:46.859 [main] INFO  utils.TestLogger - INFO: Waiting for 2 seconds
+2025-10-04 17:53:48.871 [main] INFO  utils.TestLogger - STEP 14: Verifying login success message
+2025-10-04 17:53:48.871 [main] INFO  utils.TestLogger - STEP 15: Waiting for message to appear
+2025-10-04 17:53:48.898 [main] INFO  utils.TestLogger - ? SUCCESS: Message appeared
+2025-10-04 17:53:48.898 [main] INFO  utils.TestLogger - STEP 16: Getting message from message div
+2025-10-04 17:53:48.931 [main] INFO  utils.TestLogger - INFO: Message: Login successful! Redirecting...
+2025-10-04 17:53:48.931 [main] INFO  utils.TestLogger - INFO: Actual message received: Login successful! Redirecting...
+2025-10-04 17:53:48.932 [main] INFO  utils.TestLogger - ? ASSERTION PASSED: Login success message is displayed
+2025-10-04 17:53:48.932 [main] INFO  utils.TestLogger - ? SUCCESS: Test completed successfully - Admin login working correctly
 ]]></system-out>
     <system-err><![CDATA[SLF4J: No SLF4J providers were found.
 SLF4J: Defaulting to no-operation (NOP) logger implementation
 SLF4J: See https://www.slf4j.org/codes.html#noProviders for further details.
-Oct 04, 2025 5:04:19 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+Oct 04, 2025 5:53:46 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 140
-Oct 04, 2025 5:04:19 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+Oct 04, 2025 5:53:46 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 140.0.7339.208. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
